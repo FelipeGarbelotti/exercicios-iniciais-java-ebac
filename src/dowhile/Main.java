@@ -12,6 +12,6 @@ public class Main {
             System.out.println("Você quer sair do loop?\n1 pra sim, 2 pra não ");
             resposta = sc.nextInt();
         } while (resposta == 2);
-
+        sc.close();
     }
 }

@@ -13,8 +13,5 @@ public class Main {
             scanner.next(); // Limpa a entrada inválida
         }
         int numero = scanner.nextInt();
-
-
-
     }
 }
